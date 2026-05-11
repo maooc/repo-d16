@@ -1,0 +1,123 @@
+.history-list {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.history-list h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e0e0e0;
+  position: sticky;
+  top: -16px;
+  background-color: #ffffff;
+}
+
+.no-history {
+  color: #666;
+  font-size: 14px;
+  text-align: center;
+  padding: 24px;
+}
+
+.history-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.history-item {
+  background-color: #f8f8f8;
+  border-radius: 6px;
+  padding: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 2px solid transparent;
+}
+
+.history-item:hover {
+  background-color: #f0f0f0;
+}
+
+.history-item.active {
+  border-color: #007aff;
+  background-color: #f0f7ff;
+}
+
+.history-item.unresolved {
+  border-left: 3px solid #ff3b30;
+}
+
+.history-item.resolved {
+  border-left: 3px solid #34c759;
+}
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.conflict-id {
+  font-size: 12px;
+  font-weight: 600;
+  color: #333;
+  font-family: monospace;
+}
+
+.status-badge {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.status-badge.resolved {
+  background-color: #e8f8ed;
+  color: #34c759;
+}
+
+.status-badge.pending {
+  background-color: #fff0f0;
+  color: #ff3b30;
+}
+
+.history-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.detail-row .detail-label {
+  color: #666;
+}
+
+.detail-row .detail-value {
+  color: #333;
+  font-weight: 500;
+}
+
+.detail-row .detail-value.resolution {
+  color: #34c759;
+}
+
+.detail-row.time {
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px dashed #e0e0e0;
+  justify-content: flex-end;
+  color: #999;
+}

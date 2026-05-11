@@ -1,0 +1,178 @@
+.conflict-panel {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+}
+
+.conflict-panel h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.conflict-panel.active h3 {
+  color: #ff3b30;
+}
+
+.no-conflict {
+  color: #666;
+  font-size: 14px;
+  text-align: center;
+  padding: 24px;
+}
+
+.conflict-panel.resolved {
+  background-color: #f2fff4;
+  border: 1px solid #34c759;
+}
+
+.resolved-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.resolution {
+  font-weight: 600;
+  color: #34c759;
+}
+
+.conflict-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.version-comparison {
+  display: flex;
+  gap: 12px;
+}
+
+.version {
+  flex: 1;
+  background-color: #f8f8f8;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.version.local {
+  border-left: 3px solid #007aff;
+}
+
+.version.remote {
+  border-left: 3px solid #ff9500;
+}
+
+.version h4 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.version-details {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+}
+
+.detail-label {
+  color: #666;
+}
+
+.detail-value {
+  color: #333;
+  font-weight: 500;
+}
+
+.resolve-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.resolve-options h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.option-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.resolve-btn {
+  flex: 1;
+  min-width: 100px;
+  padding: 10px 12px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.resolve-btn.keep-local {
+  background-color: #007aff;
+  color: white;
+}
+
+.resolve-btn.keep-local:hover {
+  background-color: #0051d5;
+}
+
+.resolve-btn.use-remote {
+  background-color: #ff9500;
+  color: white;
+}
+
+.resolve-btn.use-remote:hover {
+  background-color: #ff7f00;
+}
+
+.resolve-btn.manual {
+  background-color: #5856d6;
+  color: white;
+}
+
+.resolve-btn.manual:hover {
+  background-color: #4a48c7;
+}
+
+.manual-merge {
+  background-color: #f8f8f8;
+  border-radius: 6px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.manual-merge h5 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+.confirm-manual-btn {
+  background-color: #34c759;
+  color: white;
+  padding: 10px;
+  font-size: 13px;
+  width: 100%;
+}
+
+.confirm-manual-btn:hover {
+  background-color: #2db352;
+}

@@ -1,0 +1,121 @@
+.canvas-container {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 12px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.canvas-wrapper {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  background-color: #fafafa;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  min-width: 0;
+}
+
+.canvas-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+
+.annotation-box {
+  position: absolute;
+  border: 2px solid #007aff;
+  background-color: rgba(0, 122, 255, 0.1);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+  touch-action: none;
+}
+
+.annotation-box:hover {
+  background-color: rgba(0, 122, 255, 0.2);
+  border-color: #0051d5;
+}
+
+.annotation-box.selected {
+  border-color: #ff9500;
+  background-color: rgba(255, 149, 0, 0.15);
+  box-shadow: 0 0 0 2px rgba(255, 149, 0, 0.3);
+}
+
+.annotation-box.dirty {
+  border-style: dashed;
+}
+
+.annotation-label {
+  position: absolute;
+  top: -20px;
+  left: -2px;
+  background-color: #007aff;
+  color: white;
+  padding: 1px 6px;
+  font-size: 10px;
+  font-weight: 500;
+  border-radius: 3px 3px 0 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100px;
+}
+
+.annotation-box.selected .annotation-label {
+  background-color: #ff9500;
+}
+
+.annotation-info {
+  position: absolute;
+  bottom: -16px;
+  left: 0;
+  font-size: 8px;
+  color: #666;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 80px;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #666;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .canvas-container {
+    padding: 8px;
+  }
+
+  .annotation-label {
+    font-size: 9px;
+    padding: 1px 4px;
+    max-width: 70px;
+  }
+
+  .annotation-info {
+    display: none;
+  }
+
+  .annotation-box {
+    border-width: 1.5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .annotation-label {
+    font-size: 8px;
+    max-width: 50px;
+    top: -16px;
+  }
+}
